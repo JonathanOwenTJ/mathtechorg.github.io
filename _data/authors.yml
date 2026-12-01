@@ -196,3 +196,7 @@ chlopecki:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/anchlopecki"
+
+jonathanowentj:
+  name: "JonathanOwenTJ"
+  bio: "Maintains a Chinese-language directory of learning and creative resources."
